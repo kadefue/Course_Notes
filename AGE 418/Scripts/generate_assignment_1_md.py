@@ -20,6 +20,8 @@ content = """<div align="center">
 
 **PDF Version:** [Download Assignment 1 PDF](Assignment%201.pdf)
 
+**Next assignment:** [Practical Assignment 2](Assignment%202.md) | [PDF](Assignment%202.pdf)
+
 </div>
 
 ---
