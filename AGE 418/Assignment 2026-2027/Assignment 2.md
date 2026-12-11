@@ -20,7 +20,7 @@
 
 **Study area:** One district and at least three wards in Morogoro Region, Tanzania
 
-**Submission:** Individual GitHub repository and technical report; deadline and submission channel as communicated by the instructor.
+**Submission:** Individual GitHub repository and technical report; deadline **29 December 2026**; submission channel as communicated by the instructor.
 
 ## Research context and objective
 
@@ -69,7 +69,7 @@ Extend the regional analysis in Assignment 1 to an advanced, reproducible **farm
 
 Create an individual repository, preferably named `AGE418_Practical_Assignment_2`, containing the report, scripts, polygon files, tables, figures and a README. The README must identify the student and registration number, study area, data sources, repository structure and step-by-step reproduction instructions. Do not include private landowner information.
 
-Make the repository public or invite **`kadefue`** as a collaborator with access to a private repository. Submit the actual repository URL through the instructor's designated submission channel; mentioning the instructor alone is not submission. Email submissions are not accepted. The instructor will communicate the deadline.
+Make the repository public or invite **`kadefue`** as a collaborator with access to a private repository. Submit the actual repository URL through the instructor's designated submission channel by **29 December 2026**; mentioning the instructor alone is not submission. Email submissions are not accepted.
 
 ## 7. Assessment expectations
 

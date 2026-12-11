@@ -25,7 +25,7 @@ class Assignment2PDF(PDFBuilder):
             for i, command in enumerate(page):
                 page[i] = command.replace(
                     "Practical Assignment 1", "Practical Assignment 2"
-                ).replace("Deadline: 8 December 2026", "Deadline: As communicated")
+                ).replace("Deadline: 8 December 2026", "Deadline: 29 December 2026")
         return pages
 
 
